@@ -24,6 +24,10 @@ npm run build        # -> dist/
 npm run preview      # serve the build
 ```
 
+The dev server listens on localhost only. To test on a phone, opt in for that one run with
+`npm run dev -- --host` and open the printed network address. Anyone on the same network can
+reach the server while it runs, so do this only on a network you trust and stop it afterwards.
+
 No API keys, no assets to fetch, no backend. The only runtime dependency is `three`.
 
 Useful URL flags:
